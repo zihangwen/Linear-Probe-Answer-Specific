@@ -1,0 +1,2 @@
+# Probing the Emergence of Answer-Specific Representations in Chain-of-Thought Reasoning
+Google Doc: https://docs.google.com/document/d/1SQsF9-CIGlP4YvpIBDI4ltSxkv5lihmkMQWb_y11NnM/edit?tab=t.0#heading=h.fy63lxfjpk4n
